@@ -42,7 +42,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#65 — Security report: tari-ootle liquidity pool: swap on a one-sided pool pays out the entire reserve for a 1-unit input (missing zero-reserve guard) (GHSA-8mmv-p9gv-57jf)](https://github.com/tari-project/special_contributions/issues/65) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#680 — Security report: tari-universe Monero seed PIN encryption used a single unsalted SHA-256 KDF, allowing offline brute force of the PIN keyspace (GHSA-gr4c-r43w-8pp9)](https://github.com/tari-project/special_contributions/issues/680) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#716 — Security report: tari-ootle rPC server reserves 6 MiB of read buffer per inbound substream from 4-byte length prefix (1572864x amplification, unauthenticated) (GHSA-wfmg-6gv5-8qp2)](https://github.com/tari-project/special_contributions/issues/716) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
-| [#723 — Security report: wallet: GHSA-5r6r-2862-6rxx bounty-L  retro-bounty](https://github.com/tari-project/special_contributions/issues/723) | special_contributions | L | 150,000 | @? | 🟡 PR Open | — | 💬 1 |
+| [#723 — Security report: wallet: GHSA-5r6r-2862-6rxx bounty-L  retro-bounty](https://github.com/tari-project/special_contributions/issues/723) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#420 — mempool hardeing report](https://github.com/tari-project/special_contributions/issues/420) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#709 — Security report: tari-ootle unmetered component-state walks on every vault read inside a resource auth hook (check_component_scope) (GHSA-h4vw-wrx8-929c)](https://github.com/tari-project/special_contributions/issues/709) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#710 — Security report: tari-ootle consensus: unvalidated CatchUpPageMessage.next_height allows a single Byzantine committee peer to permanently suppress victim block proposals for the entire epoch and trigger tight sync loops (GHSA-49mw-pgvh-wp3c)](https://github.com/tari-project/special_contributions/issues/710) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -509,7 +509,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **491 bounties — 25,440,000 XTM**
 
-*Last updated: November 30, 2026 at 20:50 UTC*
+*Last updated: November 30, 2026 at 21:48 UTC*
 
 ### Tier Summary
 
