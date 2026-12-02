@@ -15,6 +15,16 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 | Issue | Repo | Tier | XTM | Maintainer | Status | PRs | Activity |
 |-------|------|:----:|----:|-----------|--------|:---:|:--------:|
+| [#727 — Contest winner: First to launch, 2/16](https://github.com/tari-project/special_contributions/issues/727) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#728 — Contest winner: First to launch, 3/16](https://github.com/tari-project/special_contributions/issues/728) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#731 — Contest winner: First to launch, 6/16](https://github.com/tari-project/special_contributions/issues/731) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#733 — Contest winner: First to launch, 7/16](https://github.com/tari-project/special_contributions/issues/733) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#735 — Contest winner: First to launch, 8/16](https://github.com/tari-project/special_contributions/issues/735) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#736 — Contest winner: First to launch, 9/16](https://github.com/tari-project/special_contributions/issues/736) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#737 — Contest winner: First to launch, 10/16](https://github.com/tari-project/special_contributions/issues/737) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#739 — Contest winner: First to launch, 12/16](https://github.com/tari-project/special_contributions/issues/739) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#740 — Contest winner: First to launch, 13/16](https://github.com/tari-project/special_contributions/issues/740) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
+| [#742 — Contest winner: First to launch, 14/16](https://github.com/tari-project/special_contributions/issues/742) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#43 — Security report: tari-ootle unauthenticated HotStuff restart (GHSA-wxp4-rq8h-jcvf)](https://github.com/tari-project/special_contributions/issues/43) | special_contributions | L | 150,000 | @? | 🟢 Open | — | — |
 | [#708 — Security report: tari-ootle unmetered O(N log N) Confidential container commitment moves (>10,000x underpricing) and unpriced discrete substate downs in BucketAction::Burn (GHSA-qgfh-h9fc-gw3g)](https://github.com/tari-project/special_contributions/issues/708) | special_contributions | L | 150,000 | @? | 🟢 Open | — | — |
 | [#72 — Security report: tari-ootle epoch-checkpoint total_exhaust_burn is unbounded and overflows the indexer Amount accumulator, aborting it (GHSA-jhc4-392q-5jvw)](https://github.com/tari-project/special_contributions/issues/72) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
@@ -497,6 +507,12 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#3492 — MCP server: no error shown when the configured port is already in use](https://github.com/tari-project/universe/issues/3492) | universe | S | 15,000 | @brianp | ✅ Merged | [17 PRs](https://github.com/tari-project/universe/pulls) | 💬 18 |
 | [#3494 — Scheduled mining window doesn't apply its mode when mining is already running](https://github.com/tari-project/universe/issues/3494) | universe | S | 15,000 | @brianp | ✅ Merged | [11 PRs](https://github.com/tari-project/universe/pulls) | 💬 11 |
 | [#3518 — L2 menu opens PIN setup while L1 wallet is loading, even when a PIN is already set](https://github.com/tari-project/universe/issues/3518) | universe | S | 15,000 | @brianp | ✅ Merged | [11 PRs](https://github.com/tari-project/universe/pulls) | 💬 12 |
+| [#726 — Contest winner: First to launch, 1/16](https://github.com/tari-project/special_contributions/issues/726) | special_contributions | P | 100,000 | @? | ⚫ Closed | — | 💬 1 |
+| [#729 — Contest winner: First to launch, 4/16](https://github.com/tari-project/special_contributions/issues/729) | special_contributions | P | 100,000 | @? | ⚫ Closed | — | 💬 1 |
+| [#730 — Contest winner: First to launch, 5/16](https://github.com/tari-project/special_contributions/issues/730) | special_contributions | P | 100,000 | @? | ⚫ Closed | — | 💬 1 |
+| [#738 — Contest winner: First to launch, 11/16](https://github.com/tari-project/special_contributions/issues/738) | special_contributions | P | 100,000 | @? | ⚫ Closed | — | 💬 1 |
+| [#743 — Contest winner: First to launch, 15/16](https://github.com/tari-project/special_contributions/issues/743) | special_contributions | P | 100,000 | @? | ⚫ Closed | — | 💬 1 |
+| [#745 — Contest winner: First to launch, 16/16](https://github.com/tari-project/special_contributions/issues/745) | special_contributions | P | 100,000 | @? | ⚫ Closed | — | 💬 1 |
 | [#137 — Security report: tari-ootle wASM metering ceiling bypass via nested cross-template calls (EMAIL-91)](https://github.com/tari-project/special_contributions/issues/137) | special_contributions | L | 150,000 | @? | ⚫ Closed | — | — |
 | [#145 — Security report: tari-ootle consensus message decode expands 24–48× beyond wire-byte accounting → remote unauthenticated memory exhaustion (OOM) of validator nodes (GHSA-9795-9pp8-phgh)](https://github.com/tari-project/special_contributions/issues/145) | special_contributions | L | 150,000 | @? | ⚫ Closed | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#7164 — JMT data is very large and should be optimized..](https://github.com/tari-project/tari/issues/7164) | tari | L | 150,000 | @SWvheerden | ⚫ Closed | — | — |
@@ -507,9 +523,9 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#3425 — L1 send flow never shows the network fee before the user approves](https://github.com/tari-project/universe/issues/3425) | universe | S | 15,000 | @brianp | ⚫ Closed | [1 PR](https://github.com/tari-project/universe/pulls) | 💬 2 |
 | [#103 — Mitigate risks due to "next" known CVEs version and current versions range](https://github.com/tari-project/wxtm-bridge-frontend/issues/103) | wxtm-bridge-frontend | S | 15,000 | @martinserts | ⚫ Closed | [26 PRs](https://github.com/tari-project/wxtm-bridge-frontend/pulls) | 💬 30 |
 
-**491 bounties — 25,440,000 XTM**
+**507 bounties — 27,040,000 XTM**
 
-*Last updated: December 2, 2026 at 15:48 UTC*
+*Last updated: December 2, 2026 at 16:48 UTC*
 
 ### Tier Summary
 
@@ -518,4 +534,4 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | S | 312 | 15,000 |
 | M | 111 | 60,000 |
 | L | 59 | 150,000 |
-| P | 9 | 5,250,000 total |
+| P | 25 | 6,850,000 total |
