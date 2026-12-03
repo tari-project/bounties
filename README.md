@@ -25,7 +25,6 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#134 — Security report: tari-ootle consensus MissingTransactionsResponse decodes ~0.5-1.3 GiB of heap from a single 4 MiB message (per-message transaction decode bound missing from #2761) (GHSA-h87c-879q-38hj)](https://github.com/tari-project/special_contributions/issues/134) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
 | [#163 — Security report: tari-ootle unbounded RestrictedAccessRule::AnyOf/AllOf decode amplification on the validator RPC path (GHSA-mj8q-cqch-jjv5)](https://github.com/tari-project/special_contributions/issues/163) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
 | [#235 — Security report: tari-ootle a confidential commitment of value zero satisfies rule!(resource(X)) (GHSA-3cj6-rxgj-2349)](https://github.com/tari-project/special_contributions/issues/235) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
-| [#331 — Security report: tari-universe wallet mnemonic was handed to the signing child process in an environment variable, visible to any same-user process on macOS (GHSA-2rj3-v56x-776x)](https://github.com/tari-project/special_contributions/issues/331) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
 | [#334 — Security report: tari-universe airdrop access and refresh tokens were sent in telemetry events (GHSA-pfr6-f88m-m42j)](https://github.com/tari-project/special_contributions/issues/334) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
 | [#45 — Security report: tari-ootle foreign proposal committee binding (GHSA-m493-gggq-hvvw)](https://github.com/tari-project/special_contributions/issues/45) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#85 — Security report: tari-ootle unauthenticated validator JSON-RPC can create signed exit artifact (GHSA-39x3-3pg3-px79)](https://github.com/tari-project/special_contributions/issues/85) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
@@ -49,6 +48,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#742 — Contest winner: First to launch, 14/16](https://github.com/tari-project/special_contributions/issues/742) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#65 — Security report: tari-ootle liquidity pool: swap on a one-sided pool pays out the entire reserve for a 1-unit input (missing zero-reserve guard) (GHSA-8mmv-p9gv-57jf)](https://github.com/tari-project/special_contributions/issues/65) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#716 — Security report: tari-ootle rPC server reserves 6 MiB of read buffer per inbound substream from 4-byte length prefix (1572864x amplification, unauthenticated) (GHSA-wfmg-6gv5-8qp2)](https://github.com/tari-project/special_contributions/issues/716) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
+| [#331 — Security report: tari-universe wallet mnemonic was handed to the signing child process in an environment variable, visible to any same-user process on macOS (GHSA-2rj3-v56x-776x)](https://github.com/tari-project/special_contributions/issues/331) | special_contributions | M | 60,000 | @? | 🟡 PR Open | — | 💬 1 |
 | [#420 — mempool hardeing report](https://github.com/tari-project/special_contributions/issues/420) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#709 — Security report: tari-ootle unmetered component-state walks on every vault read inside a resource auth hook (check_component_scope) (GHSA-h4vw-wrx8-929c)](https://github.com/tari-project/special_contributions/issues/709) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#710 — Security report: tari-ootle consensus: unvalidated CatchUpPageMessage.next_height allows a single Byzantine committee peer to permanently suppress victim block proposals for the entire epoch and trigger tight sync loops (GHSA-49mw-pgvh-wp3c)](https://github.com/tari-project/special_contributions/issues/710) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -525,7 +525,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **507 bounties — 27,040,000 XTM**
 
-*Last updated: December 3, 2026 at 20:50 UTC*
+*Last updated: December 3, 2026 at 21:48 UTC*
 
 ### Tier Summary
 
