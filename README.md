@@ -45,7 +45,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#677 — Contribution: fix(state_store_rocksdb): keep a substate's head at its highest version in any transition order (tari-project/tari-ootle#3820)](https://github.com/tari-project/special_contributions/issues/677) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#706 — Contribution: fix(validator_node): look up each called component once when prewarming a transaction (tari-project/tari-ootle#3809)](https://github.com/tari-project/special_contributions/issues/706) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#720 — Security report: tari-ootle multi-shard transactions locking a ValidatorFeePool substate fail at Command::LocalAccept (SubstateNotFound / DataInconsistency) after in-place leader fee updates (GHSA-vm2c-649x-xqj8)](https://github.com/tari-project/special_contributions/issues/720) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
-| [#727 — Contest winner: First to launch, 2/16](https://github.com/tari-project/special_contributions/issues/727) | special_contributions | P | 100,000 | @? | 🟡 PR Open | — | 💬 1 |
+| [#727 — Contest winner: First to launch, 2/16](https://github.com/tari-project/special_contributions/issues/727) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#731 — Contest winner: First to launch, 6/16](https://github.com/tari-project/special_contributions/issues/731) | special_contributions | P | 100,000 | @? | 🟡 PR Open | — | 💬 1 |
 | [#735 — Contest winner: First to launch, 8/16](https://github.com/tari-project/special_contributions/issues/735) | special_contributions | P | 100,000 | @? | 🟡 PR Open | — | 💬 1 |
 | [#742 — Contest winner: First to launch, 14/16](https://github.com/tari-project/special_contributions/issues/742) | special_contributions | P | 100,000 | @? | 🟡 PR Open | — | 💬 1 |
@@ -525,7 +525,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **507 bounties — 27,040,000 XTM**
 
-*Last updated: December 3, 2026 at 00:48 UTC*
+*Last updated: December 3, 2026 at 01:49 UTC*
 
 ### Tier Summary
 
