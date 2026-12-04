@@ -18,7 +18,6 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#736 — Contest winner: First to launch, 9/16](https://github.com/tari-project/special_contributions/issues/736) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#737 — Contest winner: First to launch, 10/16](https://github.com/tari-project/special_contributions/issues/737) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#739 — Contest winner: First to launch, 12/16](https://github.com/tari-project/special_contributions/issues/739) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
-| [#740 — Contest winner: First to launch, 13/16](https://github.com/tari-project/special_contributions/issues/740) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#43 — Security report: tari-ootle unauthenticated HotStuff restart (GHSA-wxp4-rq8h-jcvf)](https://github.com/tari-project/special_contributions/issues/43) | special_contributions | L | 150,000 | @? | 🟢 Open | — | — |
 | [#708 — Security report: tari-ootle unmetered O(N log N) Confidential container commitment moves (>10,000x underpricing) and unpriced discrete substate downs in BucketAction::Burn (GHSA-qgfh-h9fc-gw3g)](https://github.com/tari-project/special_contributions/issues/708) | special_contributions | L | 150,000 | @? | 🟢 Open | — | — |
 | [#72 — Security report: tari-ootle epoch-checkpoint total_exhaust_burn is unbounded and overflows the indexer Amount accumulator, aborting it (GHSA-jhc4-392q-5jvw)](https://github.com/tari-project/special_contributions/issues/72) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
@@ -45,6 +44,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#728 — Contest winner: First to launch, 3/16](https://github.com/tari-project/special_contributions/issues/728) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#731 — Contest winner: First to launch, 6/16](https://github.com/tari-project/special_contributions/issues/731) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#733 — Contest winner: First to launch, 7/16](https://github.com/tari-project/special_contributions/issues/733) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
+| [#740 — Contest winner: First to launch, 13/16](https://github.com/tari-project/special_contributions/issues/740) | special_contributions | P | 100,000 | @? | 🟡 PR Open | — | 💬 1 |
 | [#742 — Contest winner: First to launch, 14/16](https://github.com/tari-project/special_contributions/issues/742) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#65 — Security report: tari-ootle liquidity pool: swap on a one-sided pool pays out the entire reserve for a 1-unit input (missing zero-reserve guard) (GHSA-8mmv-p9gv-57jf)](https://github.com/tari-project/special_contributions/issues/65) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#716 — Security report: tari-ootle rPC server reserves 6 MiB of read buffer per inbound substream from 4-byte length prefix (1572864x amplification, unauthenticated) (GHSA-wfmg-6gv5-8qp2)](https://github.com/tari-project/special_contributions/issues/716) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -525,7 +525,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **507 bounties — 27,040,000 XTM**
 
-*Last updated: December 4, 2026 at 06:04 UTC*
+*Last updated: December 4, 2026 at 07:06 UTC*
 
 ### Tier Summary
 
