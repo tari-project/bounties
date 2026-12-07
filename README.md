@@ -17,7 +17,6 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 |-------|------|:----:|----:|-----------|--------|:---:|:--------:|
 | [#736 — Contest winner: First to launch, 9/16](https://github.com/tari-project/special_contributions/issues/736) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#786 — Contest Winning: Ootle Launch Event Creator Contest — davidj_builds](https://github.com/tari-project/special_contributions/issues/786) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
-| [#787 — Contest Winning: Ootle Launch Event Creator Contest — c7b](https://github.com/tari-project/special_contributions/issues/787) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#788 — Contest Winning: Ootle Launch Event Creator Contest — kinichi](https://github.com/tari-project/special_contributions/issues/788) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#789 — Contest Winning: Ootle Launch Event Creator Contest — hannahkrypt](https://github.com/tari-project/special_contributions/issues/789) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#790 — Contest Winning: Ootle Launch Event Creator Contest — terence](https://github.com/tari-project/special_contributions/issues/790) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
@@ -49,6 +48,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#677 — Contribution: fix(state_store_rocksdb): keep a substate's head at its highest version in any transition order (tari-project/tari-ootle#3820)](https://github.com/tari-project/special_contributions/issues/677) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#706 — Contribution: fix(validator_node): look up each called component once when prewarming a transaction (tari-project/tari-ootle#3809)](https://github.com/tari-project/special_contributions/issues/706) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#720 — Security report: tari-ootle multi-shard transactions locking a ValidatorFeePool substate fail at Command::LocalAccept (SubstateNotFound / DataInconsistency) after in-place leader fee updates (GHSA-vm2c-649x-xqj8)](https://github.com/tari-project/special_contributions/issues/720) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
+| [#787 — Contest Winning: Ootle Launch Event Creator Contest — c7b](https://github.com/tari-project/special_contributions/issues/787) | special_contributions | P | 100,000 | @? | 🟡 PR Open | — | 💬 1 |
 | [#65 — Security report: tari-ootle liquidity pool: swap on a one-sided pool pays out the entire reserve for a 1-unit input (missing zero-reserve guard) (GHSA-8mmv-p9gv-57jf)](https://github.com/tari-project/special_contributions/issues/65) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#716 — Security report: tari-ootle rPC server reserves 6 MiB of read buffer per inbound substream from 4-byte length prefix (1572864x amplification, unauthenticated) (GHSA-wfmg-6gv5-8qp2)](https://github.com/tari-project/special_contributions/issues/716) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#331 — Security report: tari-universe wallet mnemonic was handed to the signing child process in an environment variable, visible to any same-user process on macOS (GHSA-2rj3-v56x-776x)](https://github.com/tari-project/special_contributions/issues/331) | special_contributions | M | 60,000 | @? | 🟡 PR Open | — | 💬 1 |
@@ -535,7 +535,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **517 bounties — 28,040,000 XTM**
 
-*Last updated: December 7, 2026 at 22:05 UTC*
+*Last updated: December 7, 2026 at 23:04 UTC*
 
 ### Tier Summary
 
