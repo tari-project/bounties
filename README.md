@@ -535,7 +535,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **517 bounties — 28,040,000 XTM**
 
-*Last updated: December 8, 2026 at 22:29 UTC*
+*Last updated: December 8, 2026 at 23:30 UTC*
 
 ### Tier Summary
 
