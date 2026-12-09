@@ -46,7 +46,8 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#677 — Contribution: fix(state_store_rocksdb): keep a substate's head at its highest version in any transition order (tari-project/tari-ootle#3820)](https://github.com/tari-project/special_contributions/issues/677) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#706 — Contribution: fix(validator_node): look up each called component once when prewarming a transaction (tari-project/tari-ootle#3809)](https://github.com/tari-project/special_contributions/issues/706) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#720 — Security report: tari-ootle multi-shard transactions locking a ValidatorFeePool substate fail at Command::LocalAccept (SubstateNotFound / DataInconsistency) after in-place leader fee updates (GHSA-vm2c-649x-xqj8)](https://github.com/tari-project/special_contributions/issues/720) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
-| [#811 — Security report: bulletproof plus: GHSA-ff77-75hv-4fq9 bounty-s retro-bounty](https://github.com/tari-project/special_contributions/issues/811) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
+| [#811 — Security report: bulletproof plus: GHSA-ff77-75hv-4fq9 bounty-s retro-bounty](https://github.com/tari-project/special_contributions/issues/811) | special_contributions | S | 15,000 | @? | 🟢 Open | — | 💬 1 |
+| [#813 — Retro bounty for GHSA-r7qj-2rhc-877v](https://github.com/tari-project/special_contributions/issues/813) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#736 — Contest winner: First to launch, 9/16](https://github.com/tari-project/special_contributions/issues/736) | special_contributions | P | 100,000 | @? | 🟡 PR Open | — | 💬 1 |
 | [#790 — Contest Winning: Ootle Launch Event Creator Contest — terence](https://github.com/tari-project/special_contributions/issues/790) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#65 — Security report: tari-ootle liquidity pool: swap on a one-sided pool pays out the entire reserve for a 1-unit input (missing zero-reserve guard) (GHSA-8mmv-p9gv-57jf)](https://github.com/tari-project/special_contributions/issues/65) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -534,15 +535,15 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#3425 — L1 send flow never shows the network fee before the user approves](https://github.com/tari-project/universe/issues/3425) | universe | S | 15,000 | @brianp | ⚫ Closed | [1 PR](https://github.com/tari-project/universe/pulls) | 💬 2 |
 | [#103 — Mitigate risks due to "next" known CVEs version and current versions range](https://github.com/tari-project/wxtm-bridge-frontend/issues/103) | wxtm-bridge-frontend | S | 15,000 | @martinserts | ⚫ Closed | [26 PRs](https://github.com/tari-project/wxtm-bridge-frontend/pulls) | 💬 30 |
 
-**518 bounties — 28,055,000 XTM**
+**519 bounties — 28,070,000 XTM**
 
-*Last updated: December 9, 2026 at 12:29 UTC*
+*Last updated: December 9, 2026 at 13:30 UTC*
 
 ### Tier Summary
 
 | Tier | Count | XTM |
 |:----:|:-----:|----:|
-| S | 313 | 15,000 |
+| S | 314 | 15,000 |
 | M | 111 | 60,000 |
 | L | 59 | 150,000 |
 | P | 35 | 7,850,000 total |
