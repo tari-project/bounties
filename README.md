@@ -47,7 +47,6 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#677 — Contribution: fix(state_store_rocksdb): keep a substate's head at its highest version in any transition order (tari-project/tari-ootle#3820)](https://github.com/tari-project/special_contributions/issues/677) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#706 — Contribution: fix(validator_node): look up each called component once when prewarming a transaction (tari-project/tari-ootle#3809)](https://github.com/tari-project/special_contributions/issues/706) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#720 — Security report: tari-ootle multi-shard transactions locking a ValidatorFeePool substate fail at Command::LocalAccept (SubstateNotFound / DataInconsistency) after in-place leader fee updates (GHSA-vm2c-649x-xqj8)](https://github.com/tari-project/special_contributions/issues/720) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
-| [#787 — Contest Winning: Ootle Launch Event Creator Contest — c7b](https://github.com/tari-project/special_contributions/issues/787) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#790 — Contest Winning: Ootle Launch Event Creator Contest — terence](https://github.com/tari-project/special_contributions/issues/790) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#65 — Security report: tari-ootle liquidity pool: swap on a one-sided pool pays out the entire reserve for a 1-unit input (missing zero-reserve guard) (GHSA-8mmv-p9gv-57jf)](https://github.com/tari-project/special_contributions/issues/65) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#716 — Security report: tari-ootle rPC server reserves 6 MiB of read buffer per inbound substream from 4-byte length prefix (1572864x amplification, unauthenticated) (GHSA-wfmg-6gv5-8qp2)](https://github.com/tari-project/special_contributions/issues/716) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -82,6 +81,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#742 — Contest winner: First to launch, 14/16](https://github.com/tari-project/special_contributions/issues/742) | special_contributions | P | 100,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#743 — Contest winner: First to launch, 15/16](https://github.com/tari-project/special_contributions/issues/743) | special_contributions | P | 100,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#745 — Contest winner: First to launch, 16/16](https://github.com/tari-project/special_contributions/issues/745) | special_contributions | P | 100,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
+| [#787 — Contest Winning: Ootle Launch Event Creator Contest — c7b](https://github.com/tari-project/special_contributions/issues/787) | special_contributions | P | 100,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#1 — Upgrade faqqer](https://github.com/tari-project/faqqer/issues/1) | faqqer | L | 150,000 | @metalaureate | ✅ Merged | [3 PRs](https://github.com/tari-project/faqqer/pulls) | 💬 3 |
 | [#119 — Migration from console wallet](https://github.com/tari-project/minotari-cli/issues/119) | minotari-cli | L | 150,000 | @SWvheerden | ✅ Merged | [3 PRs](https://github.com/tari-project/minotari-cli/pulls) | 💬 3 |
 | [#-165 — TIP-3: Tari Community Forums](https://github.com/tari-project/rfcs/pull/165) | rfcs | L | 150,000 | @SWvheerden | ✅ Merged | [1 PR](https://github.com/tari-project/rfcs/pulls) | 💬 1 |
@@ -535,7 +535,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **517 bounties — 28,040,000 XTM**
 
-*Last updated: December 8, 2026 at 23:30 UTC*
+*Last updated: December 9, 2026 at 00:29 UTC*
 
 ### Tier Summary
 
