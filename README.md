@@ -15,7 +15,6 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 | Issue | Repo | Tier | XTM | Maintainer | Status | PRs | Activity |
 |-------|------|:----:|----:|-----------|--------|:---:|:--------:|
-| [#736 — Contest winner: First to launch, 9/16](https://github.com/tari-project/special_contributions/issues/736) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#786 — Contest Winning: Ootle Launch Event Creator Contest — davidj_builds](https://github.com/tari-project/special_contributions/issues/786) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#788 — Contest Winning: Ootle Launch Event Creator Contest — kinichi](https://github.com/tari-project/special_contributions/issues/788) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#789 — Contest Winning: Ootle Launch Event Creator Contest — hannahkrypt](https://github.com/tari-project/special_contributions/issues/789) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
@@ -48,6 +47,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#706 — Contribution: fix(validator_node): look up each called component once when prewarming a transaction (tari-project/tari-ootle#3809)](https://github.com/tari-project/special_contributions/issues/706) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#720 — Security report: tari-ootle multi-shard transactions locking a ValidatorFeePool substate fail at Command::LocalAccept (SubstateNotFound / DataInconsistency) after in-place leader fee updates (GHSA-vm2c-649x-xqj8)](https://github.com/tari-project/special_contributions/issues/720) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
 | [#811 — Security report: bulletproof plus: GHSA-ff77-75hv-4fq9 bounty-s retro-bounty](https://github.com/tari-project/special_contributions/issues/811) | special_contributions | S | 15,000 | @? | 🟢 Open | — | — |
+| [#736 — Contest winner: First to launch, 9/16](https://github.com/tari-project/special_contributions/issues/736) | special_contributions | P | 100,000 | @? | 🟡 PR Open | — | 💬 1 |
 | [#790 — Contest Winning: Ootle Launch Event Creator Contest — terence](https://github.com/tari-project/special_contributions/issues/790) | special_contributions | P | 100,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#65 — Security report: tari-ootle liquidity pool: swap on a one-sided pool pays out the entire reserve for a 1-unit input (missing zero-reserve guard) (GHSA-8mmv-p9gv-57jf)](https://github.com/tari-project/special_contributions/issues/65) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#716 — Security report: tari-ootle rPC server reserves 6 MiB of read buffer per inbound substream from 4-byte length prefix (1572864x amplification, unauthenticated) (GHSA-wfmg-6gv5-8qp2)](https://github.com/tari-project/special_contributions/issues/716) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -536,7 +536,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **518 bounties — 28,055,000 XTM**
 
-*Last updated: December 9, 2026 at 08:30 UTC*
+*Last updated: December 9, 2026 at 09:29 UTC*
 
 ### Tier Summary
 
