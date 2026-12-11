@@ -55,7 +55,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#709 — Security report: tari-ootle unmetered component-state walks on every vault read inside a resource auth hook (check_component_scope) (GHSA-h4vw-wrx8-929c)](https://github.com/tari-project/special_contributions/issues/709) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#710 — Security report: tari-ootle consensus: unvalidated CatchUpPageMessage.next_height allows a single Byzantine committee peer to permanently suppress victim block proposals for the entire epoch and trigger tight sync loops (GHSA-49mw-pgvh-wp3c)](https://github.com/tari-project/special_contributions/issues/710) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#712 — Contribution: fix(consensus): bound timeout votes per sender so committees resume after long quorum loss (tari-project/tari-ootle#3758)](https://github.com/tari-project/special_contributions/issues/712) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
-| [#819 — bounty for GHSA-mj9q-3cxw-wj55](https://github.com/tari-project/special_contributions/issues/819) | special_contributions | M | 60,000 | @? | 🟡 PR Open | — | 💬 1 |
+| [#819 — bounty for GHSA-mj9q-3cxw-wj55](https://github.com/tari-project/special_contributions/issues/819) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#3299 — CPU mining capped at 64 threads on Windows machines with 64+ logical cores](https://github.com/tari-project/universe/issues/3299) | universe | M | 60,000 | @brianp | 🟡 PR Open | [6 PRs](https://github.com/tari-project/universe/pulls) | 💬 7 |
 | [#659 — Report: tari-ootle min_epoch validation ordering and missing consensus window check allow gossipsub sender-fault bypass, premature execution before min_epoch, and parked-proposal stalls (GHSA-2cvw-5986-qgcc)](https://github.com/tari-project/special_contributions/issues/659) | special_contributions | S | 15,000 | @? | 🟡 PR Open | [2 PRs](https://github.com/tari-project/special_contributions/pulls) | 💬 2 |
 | [#689 — Contribution: fix(template_macros): validate non-wasm templates, allow impl-before-struct, and improve AST diagnostics (tari-project/tari-ootle#3468)](https://github.com/tari-project/special_contributions/issues/689) | special_contributions | S | 15,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -539,7 +539,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 
 **521 bounties — 28,280,000 XTM**
 
-*Last updated: December 11, 2026 at 18:30 UTC*
+*Last updated: December 11, 2026 at 19:29 UTC*
 
 ### Tier Summary
 
