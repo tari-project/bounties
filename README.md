@@ -25,6 +25,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#795 — Contest Winning: Ootle Launch Event Creator Contest — mussadiq_0x](https://github.com/tari-project/special_contributions/issues/795) | special_contributions | P | 100,000 | @? | 🟢 Open | — | — |
 | [#43 — Security report: tari-ootle unauthenticated HotStuff restart (GHSA-wxp4-rq8h-jcvf)](https://github.com/tari-project/special_contributions/issues/43) | special_contributions | L | 150,000 | @? | 🟢 Open | — | — |
 | [#708 — Security report: tari-ootle unmetered O(N log N) Confidential container commitment moves (>10,000x underpricing) and unpriced discrete substate downs in BucketAction::Burn (GHSA-qgfh-h9fc-gw3g)](https://github.com/tari-project/special_contributions/issues/708) | special_contributions | L | 150,000 | @? | 🟢 Open | — | — |
+| [#822 — security report for: GHSA-924g-f478-v5q5](https://github.com/tari-project/special_contributions/issues/822) | special_contributions | L | 150,000 | @? | 🟢 Open | — | — |
 | [#72 — Security report: tari-ootle epoch-checkpoint total_exhaust_burn is unbounded and overflows the indexer Amount accumulator, aborting it (GHSA-jhc4-392q-5jvw)](https://github.com/tari-project/special_contributions/issues/72) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
 | [#134 — Security report: tari-ootle consensus MissingTransactionsResponse decodes ~0.5-1.3 GiB of heap from a single 4 MiB message (per-message transaction decode bound missing from #2761) (GHSA-h87c-879q-38hj)](https://github.com/tari-project/special_contributions/issues/134) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
 | [#163 — Security report: tari-ootle unbounded RestrictedAccessRule::AnyOf/AllOf decode amplification on the validator RPC path (GHSA-mj8q-cqch-jjv5)](https://github.com/tari-project/special_contributions/issues/163) | special_contributions | M | 60,000 | @? | 🟢 Open | — | — |
@@ -54,10 +55,10 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#709 — Security report: tari-ootle unmetered component-state walks on every vault read inside a resource auth hook (check_component_scope) (GHSA-h4vw-wrx8-929c)](https://github.com/tari-project/special_contributions/issues/709) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#710 — Security report: tari-ootle consensus: unvalidated CatchUpPageMessage.next_height allows a single Byzantine committee peer to permanently suppress victim block proposals for the entire epoch and trigger tight sync loops (GHSA-49mw-pgvh-wp3c)](https://github.com/tari-project/special_contributions/issues/710) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#712 — Contribution: fix(consensus): bound timeout votes per sender so committees resume after long quorum loss (tari-project/tari-ootle#3758)](https://github.com/tari-project/special_contributions/issues/712) | special_contributions | M | 60,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
+| [#819 — bounty for GHSA-mj9q-3cxw-wj55](https://github.com/tari-project/special_contributions/issues/819) | special_contributions | M | 60,000 | @? | 🟡 PR Open | — | 💬 1 |
 | [#3299 — CPU mining capped at 64 threads on Windows machines with 64+ logical cores](https://github.com/tari-project/universe/issues/3299) | universe | M | 60,000 | @brianp | 🟡 PR Open | [6 PRs](https://github.com/tari-project/universe/pulls) | 💬 7 |
 | [#659 — Report: tari-ootle min_epoch validation ordering and missing consensus window check allow gossipsub sender-fault bypass, premature execution before min_epoch, and parked-proposal stalls (GHSA-2cvw-5986-qgcc)](https://github.com/tari-project/special_contributions/issues/659) | special_contributions | S | 15,000 | @? | 🟡 PR Open | [2 PRs](https://github.com/tari-project/special_contributions/pulls) | 💬 2 |
 | [#689 — Contribution: fix(template_macros): validate non-wasm templates, allow impl-before-struct, and improve AST diagnostics (tari-project/tari-ootle#3468)](https://github.com/tari-project/special_contributions/issues/689) | special_contributions | S | 15,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
-| [#811 — Security report: bulletproof plus: GHSA-ff77-75hv-4fq9 bounty-s retro-bounty](https://github.com/tari-project/special_contributions/issues/811) | special_contributions | S | 15,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#340 — Contest Winning: September 2026 Build Contest](https://github.com/tari-project/special_contributions/issues/340) | special_contributions | P | 1,000,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#350 — Contest Winning: September 2026 Build Contest (2nd Place)](https://github.com/tari-project/special_contributions/issues/350) | special_contributions | P | 500,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#351 — Contest Winning: September 2026 Build Contest (3rd Place)](https://github.com/tari-project/special_contributions/issues/351) | special_contributions | P | 250,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -502,6 +503,7 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#693 — Contribution: fix(wallet-sdk-services): reconcile confidential output spent status on vault refresh (tari-project/tari-ootle#3983)](https://github.com/tari-project/special_contributions/issues/693) | special_contributions | S | 15,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#701 — Contribution: fix(engine): enforce component scope on VaultAction read operations (tari-project/tari-ootle#3773)](https://github.com/tari-project/special_contributions/issues/701) | special_contributions | S | 15,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#702 — Contribution: fix(walletd)!: scope validator fee permissions by claim key (tari-project/tari-ootle#3796)](https://github.com/tari-project/special_contributions/issues/702) | special_contributions | S | 15,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
+| [#811 — Security report: bulletproof plus: GHSA-ff77-75hv-4fq9 bounty-s retro-bounty](https://github.com/tari-project/special_contributions/issues/811) | special_contributions | S | 15,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
 | [#-7822 — fix: consume merge mining proxy monero reservation](https://github.com/tari-project/tari/pull/7822) | tari | S | 15,000 | @SWvheerden | ✅ Merged | [1 PR](https://github.com/tari-project/tari/pulls) | 💬 1 |
 | [#-7259 — feat: auto zero value coinbase reward calculation](https://github.com/tari-project/tari/pull/7259) | tari | S | 15,000 | @SWvheerden | ✅ Merged | [1 PR](https://github.com/tari-project/tari/pulls) | 💬 1 |
 | [#-7242 — fix: minotari_merge_mining_proxy returns Tari block hash even if submit_to_origin is disabled](https://github.com/tari-project/tari/pull/7242) | tari | S | 15,000 | @SWvheerden | ✅ Merged | [1 PR](https://github.com/tari-project/tari/pulls) | 💬 1 |
@@ -535,15 +537,15 @@ Open bounties for the Tari ecosystem. Pick one, ship it, get paid.
 | [#3425 — L1 send flow never shows the network fee before the user approves](https://github.com/tari-project/universe/issues/3425) | universe | S | 15,000 | @brianp | ⚫ Closed | [1 PR](https://github.com/tari-project/universe/pulls) | 💬 2 |
 | [#103 — Mitigate risks due to "next" known CVEs version and current versions range](https://github.com/tari-project/wxtm-bridge-frontend/issues/103) | wxtm-bridge-frontend | S | 15,000 | @martinserts | ⚫ Closed | [26 PRs](https://github.com/tari-project/wxtm-bridge-frontend/pulls) | 💬 30 |
 
-**519 bounties — 28,070,000 XTM**
+**521 bounties — 28,280,000 XTM**
 
-*Last updated: December 11, 2026 at 12:29 UTC*
+*Last updated: December 11, 2026 at 13:32 UTC*
 
 ### Tier Summary
 
 | Tier | Count | XTM |
 |:----:|:-----:|----:|
 | S | 314 | 15,000 |
-| M | 111 | 60,000 |
-| L | 59 | 150,000 |
+| M | 112 | 60,000 |
+| L | 60 | 150,000 |
 | P | 35 | 7,850,000 total |
