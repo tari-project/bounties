@@ -212,6 +212,14 @@ def render_readme(issues):
 
 def main():
     dry_run = "--dry-run" in sys.argv
+    readme_path = os.path.join(ROOT_DIR, "README.md")
+    # HQ tracks priced and retroactive awards missing from the legacy label scan.
+    if not dry_run and os.path.isfile(readme_path):
+        with open(readme_path, encoding="utf-8") as current:
+            if "<!-- tari-hq-managed-board -->" in current.read():
+                print("Tari HQ manages this board. Use --dry-run to preview the label scan.")
+                return
+
     local_titles = load_local_titles()
     issues = fetch_bounty_issues(local_titles)
     readme = render_readme(issues)
@@ -219,7 +227,6 @@ def main():
     if dry_run:
         print(readme)
     else:
-        readme_path = os.path.join(ROOT_DIR, "README.md")
         with open(readme_path, "w") as f:
             f.write(readme)
         print(f"Wrote README.md ({len(issues)} issues from GitHub labels)", file=sys.stderr)
