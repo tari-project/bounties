@@ -62,6 +62,7 @@ The **PRs** column shows the highest recorded PR count. **Activity** preserves h
 | [#843 — Security report: tari-ootle full Accounts Credit Unspendable SpendAuthorization::Script and Reclaimable SpendAuthorization::KeyAndScript Stealth UTXOs as Confirmed Spendable Balance (GHSA-8373-44wj-v7f6)](https://github.com/tari-project/special_contributions/issues/843) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | — |
 | [#844 — Security report: tari-ootle sub-quorum 2-of-5 ValidatorOracleConfigFollower allows <= f Byzantine validators to replace MainNet indexer committees and bypass ValidatorSetDiverged (GHSA-xj3g-j4c3-75f8)](https://github.com/tari-project/special_contributions/issues/844) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | — |
 | [#848 — Security report: tari-ootle unauthenticated ~270x Memory (~1.08-1.23 GiB) and CPU Amplification Plus Consensus Decode Pipeline Freeze via Unbounded Block.commands and Raw TransactionId JMT Construction (GHSA-mv79-qx24-98hh)](https://github.com/tari-project/special_contributions/issues/848) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | — |
+| [#855 — Security report: tari-ootle cross-Shard Accept vs. AcceptFeeRejectRest Execution Divergence Under Asynchronous PublishTemplate Visibility Enables Cross-Shard Stealth/XTR Double-Spend and Permanent LocalAccepted Substate Freeze (GHSA-872f-v7gv-fvfc)](https://github.com/tari-project/special_contributions/issues/855) | special_contributions | L | 150,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | — |
 | [#3299 — CPU mining capped at 64 threads on Windows machines with 64+ logical cores](https://github.com/tari-project/universe/issues/3299) | universe | M | 60,000 | @brianp | 🟡 Claimed | [6 PRs](https://github.com/tari-project/universe/pulls) | 💬 7 |
 | [#813 — Retro bounty for GHSA-r7qj-2rhc-877v](https://github.com/tari-project/special_contributions/issues/813) | special_contributions | S | 15,000 | @? | 🟡 PR Open | [1 PR](https://github.com/tari-project/special_contributions/pulls) | — |
 | [#340 — Contest Winning: September 2026 Build Contest](https://github.com/tari-project/special_contributions/issues/340) | special_contributions | P | 1,000,000 | @? | ✅ Merged | [1 PR](https://github.com/tari-project/special_contributions/pulls) | 💬 1 |
@@ -552,9 +553,9 @@ The **PRs** column shows the highest recorded PR count. **Activity** preserves h
 | [#3425 — L1 send flow never shows the network fee before the user approves](https://github.com/tari-project/universe/issues/3425) | universe | S | 15,000 | @brianp | ⚫ Closed | [1 PR](https://github.com/tari-project/universe/pulls) | 💬 2 |
 | [#103 — Mitigate risks due to "next" known CVEs version and current versions range](https://github.com/tari-project/wxtm-bridge-frontend/issues/103) | wxtm-bridge-frontend | S | 15,000 | @martinserts | ⚫ Closed | [26 PRs](https://github.com/tari-project/wxtm-bridge-frontend/pulls) | 💬 30 |
 
-**529 bounties — 30,780,000 XTM**
+**530 bounties — 30,930,000 XTM**
 
-*Last updated: December 30, 2026 at 03:41 UTC*
+*Last updated: December 30, 2026 at 08:41 UTC*
 
 ### Tier Summary
 
@@ -562,5 +563,5 @@ The **PRs** column shows the highest recorded PR count. **Activity** preserves h
 |:----:|:-----:|----:|
 | S | 314 | 15,000 |
 | M | 112 | 60,000 |
-| L | 65 | 150,000 |
+| L | 66 | 150,000 |
 | P | 38 | 9,600,000 total |
